@@ -1,2 +1,22 @@
+[branch]
+  autosetupmerge = always
+  autosetuprebase = always
+[merge]
+  conflictstyle = diff3
+[push]
+  default = simple
+[pull]
+  rebase = true
+[init]
+  defaultBranch = master
+
+[format]
+  pretty = %h (%ar) %an
+  pretty = %h (%ar) %an %C(bold)%s%Creset%d
+  pretty = %h %an %ad %s
+  pretty = %h (%ar) %C(bold)%s%Creset%d
+[log]
+  date = format:%y%m%d
+
 [includeIf "gitdir:~/_/GITHUB/**"]
   path = .gitconfig-github
