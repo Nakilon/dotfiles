@@ -14,4 +14,4 @@ compinit
 
 export HOMEBREW_NO_ANALYTICS=1
 
-export PATH="${${(%):-%x}:A:h}/bin:$PATH"
+export PATH="$HOME/_/GITHUB/dotfiles/bin:$PATH"
