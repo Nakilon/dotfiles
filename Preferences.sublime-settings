@@ -1,0 +1,27 @@
+{
+  "atomic_save": false,
+  // "auto_complete": false,
+  "color_scheme": "Packages/Color Scheme - Default/Slush & Poppies.tmTheme",
+  "ensure_newline_at_eof_on_save": true,
+  "font_size": 15,
+  "ignored_packages":
+  [
+    "Commando",
+    "Formatter",
+    "HTMLBeautify",
+    "Indent XML",
+    "IndentX",
+    "Prettierd Format",
+    "SelectionTools",
+    "ShellCommand",
+    "SublimeLinter-xmllint",
+    "Vintage",
+  ],
+  "index_files": false,
+  // "show_git_status": false,
+  "tab_size": 2,
+  "translate_tabs_to_spaces": true,
+  "trim_trailing_white_space_on_save": true,
+  "ui_scale": 2.0,
+  "auto_complete_include_snippets_when_typing": false,
+}
